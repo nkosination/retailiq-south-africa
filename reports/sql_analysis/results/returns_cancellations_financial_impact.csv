@@ -1,0 +1,5 @@
+"transaction_category","transaction_lines","net_quantity","positive_revenue","negative_revenue","net_revenue"
+"Neither",1010539,11455912,20476260.45,-158676.14,20317584.31
+"Cancellation only",1,1,373.57,NULL,373.57
+"Return only",3393,-569314,NULL,NULL,0.00
+"Cancellation and return",19103,-476820,NULL,-1462424.18,-1462424.18

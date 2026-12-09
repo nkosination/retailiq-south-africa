@@ -1,0 +1,6 @@
+"purchasing_segment","total_customers","customer_share_pct","total_net_revenue","avg_revenue_per_customer","avg_invoices_per_customer"
+"One-time",1626,27.65,560272.56,344.57,1.00
+"Occasional",2454,41.73,2905362.90,1183.93,3.11
+"Regular",1504,25.57,6003178.84,3991.48,10.05
+"Frequent",243,4.13,3376064.81,13893.27,29.50
+"Very frequent",54,0.92,4529925.15,83887.50,100.80
